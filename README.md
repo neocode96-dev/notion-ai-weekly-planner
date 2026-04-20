@@ -1,4 +1,4 @@
-# 🧠 Notion AI Weekly Planner
+# 🧠 PLANEADOR AUTOMATIZADO NOTION + PYTHON
 
 Automatiza tu semana completa en segundos usando Python + Notion.
 
